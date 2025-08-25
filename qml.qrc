@@ -1,0 +1,265 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>AutoDetect.qml</file>
+        <file>LeftMenu.qml</file>
+        <file>LiveDiagnosticScreen.qml</file>
+        <file>SystemInformation.qml</file>
+        <file>SystemLogs.qml</file>
+        <file>SystemInfo.qml</file>
+        <file>Pneumatics.qml</file>
+        <file>MainPCB.qml</file>
+        <file>Command.qml</file>
+        <file>Reports.qml</file>
+        <file>LogMenus.qml</file>
+        <file>PredReliability.qml</file>
+        <file>ExcelDbTest.qml</file>
+        <file>Images1/Admin.png</file>
+        <file>Images1/Admin_yellow.png</file>
+        <file>Images1/Age icon.png</file>
+        <file>Images1/Alarm Off.png</file>
+        <file>Images1/animated_download.gif</file>
+        <file>Images1/animated_tick.gif</file>
+        <file>Images1/AUTO.png</file>
+        <file>Images1/back-button.png</file>
+        <file>Images1/BasicView.png</file>
+        <file>Images1/BasicView1.png</file>
+        <file>Images1/battery-empty.png</file>
+        <file>Images1/bell-slash.png</file>
+        <file>Images1/calender.png</file>
+        <file>Images1/cancel.png</file>
+        <file>Images1/check-mark.png</file>
+        <file>Images1/clock.png</file>
+        <file>Images1/close.png</file>
+        <file>Images1/CloseTube.jpeg</file>
+        <file>Images1/CloseTube.png</file>
+        <file>Images1/Config.png</file>
+        <file>Images1/Config_yellow.png</file>
+        <file>Images1/connectLung.jpeg</file>
+        <file>Images1/connectLung.png</file>
+        <file>Images1/DetailedView.png</file>
+        <file>Images1/DetailedView1.png</file>
+        <file>Images1/Diagnostics.png</file>
+        <file>Images1/diagnostics_yellow.png</file>
+        <file>Images1/DistanceView.png</file>
+        <file>Images1/DistanceView1.png</file>
+        <file>Images1/download.png</file>
+        <file>Images1/Events1.png</file>
+        <file>Images1/events_yellow.png</file>
+        <file>Images1/excel.png</file>
+        <file>Images1/eye-recognition.png</file>
+        <file>Images1/eye.png</file>
+        <file>Images1/eye_UserView.png</file>
+        <file>Images1/Family View icon black.png</file>
+        <file>Images1/Family View icon.png</file>
+        <file>Images1/familyView.jpg</file>
+        <file>Images1/familyView.png</file>
+        <file>Images1/familyView1.png</file>
+        <file>Images1/folder-open.png</file>
+        <file>Images1/folder.png</file>
+        <file>Images1/GroupPCV_adult (2).png</file>
+        <file>Images1/GroupPCV_adult.png</file>
+        <file>Images1/Humidifier1.png</file>
+        <file>Images1/Humidifier2.png</file>
+        <file>Images1/INNOVENT.png</file>
+        <file>Images1/landingpage.png</file>
+        <file>Images1/loops_graphs.png</file>
+        <file>Images1/Loops_graphs_yellow.png</file>
+        <file>Images1/mark.png</file>
+        <file>Images1/minus.png</file>
+        <file>Images1/minus_small.png</file>
+        <file>Images1/Monitoring.png</file>
+        <file>Images1/Monitoring_yellow.png</file>
+        <file>Images1/Nebulizer.png</file>
+        <file>Images1/Notepad.png</file>
+        <file>Images1/Notepad_yellow.png</file>
+        <file>Images1/O2.png</file>
+        <file>Images1/O2_blue.png</file>
+        <file>Images1/O2_grey.png</file>
+        <file>Images1/Onclciked userViews.png</file>
+        <file>Images1/onClickedScreens.png</file>
+        <file>Images1/onClickedSettings.png</file>
+        <file>Images1/onClickedTools.png</file>
+        <file>Images1/openTube.jpeg</file>
+        <file>Images1/openTube.png</file>
+        <file>Images1/Parameters1.png</file>
+        <file>Images1/Parameters_yellow.png</file>
+        <file>Images1/Patient name icon.png</file>
+        <file>Images1/pause-button.png</file>
+        <file>Images1/pause.png</file>
+        <file>Images1/PCV_adult icon.png</file>
+        <file>Images1/plus.png</file>
+        <file>Images1/plus_small.png</file>
+        <file>Images1/process.png</file>
+        <file>Images1/record_start.png</file>
+        <file>Images1/record_stop.png</file>
+        <file>Images1/right-arrow.png</file>
+        <file>Images1/savedownload.png</file>
+        <file>Images1/ScreeenLock_yellow.png</file>
+        <file>Images1/Screen Lock Unlock.png</file>
+        <file>Images1/Screen Video Grab.png</file>
+        <file>Images1/screens.png</file>
+        <file>Images1/Screens_grey.png</file>
+        <file>Images1/Screenshot_yellow.png</file>
+        <file>Images1/Screensshot.png</file>
+        <file>Images1/ScreenVideo_yellow.png</file>
+        <file>Images1/settings.png</file>
+        <file>Images1/Settings1.png</file>
+        <file>Images1/Settings_grey.png</file>
+        <file>Images1/Settings_yellow.png</file>
+        <file>Images1/silence.png</file>
+        <file>Images1/Sleeping Grey.png</file>
+        <file>Images1/sleeping.png</file>
+        <file>Images1/sound-wave.gif</file>
+        <file>Images1/Start.png</file>
+        <file>Images1/Start_grey.png</file>
+        <file>Images1/stop-button .png</file>
+        <file>Images1/Stop.png</file>
+        <file>Images1/SubtractWeight.png</file>
+        <file>Images1/switch Off.png</file>
+        <file>Images1/switch_yellow.png</file>
+        <file>Images1/thunder_blue.png</file>
+        <file>Images1/thunder_gray.png</file>
+        <file>Images1/tick.png</file>
+        <file>Images1/timer.png</file>
+        <file>Images1/tools.png</file>
+        <file>Images1/Tools_blue.png</file>
+        <file>Images1/Tools_grey.png</file>
+        <file>Images1/Trends1.png</file>
+        <file>Images1/Trends_yellow.png</file>
+        <file>Images1/UnionPatient_name (2).png</file>
+        <file>Images1/UnionPatient_name.png</file>
+        <file>Images1/User views grey.png</file>
+        <file>Images1/User Views icon.png</file>
+        <file>Images1/User Views_grey.png</file>
+        <file>Images1/User1View.png</file>
+        <file>Images1/UserView1.png</file>
+        <file>Images1/userViews.png</file>
+        <file>Images1/Vector (1).png</file>
+        <file>Images1/Vector.png</file>
+        <file>Images1/VectorAge (2).png</file>
+        <file>Images1/VectorAge.png</file>
+        <file>Images1/volume-up.png</file>
+        <file>Images1/weight icon.png</file>
+        <file>Images1/weight.png</file>
+        <file>ProductEntry.qml</file>
+        <file>Images/alarm.png</file>
+        <file>Images/alarm_live21.png</file>
+        <file>Images/analyze_live21.png</file>
+        <file>Images/arrow.png</file>
+        <file>Images/bluetooth.connect.png</file>
+        <file>Images/bluetooth.png</file>
+        <file>Images/bluetooth2.png</file>
+        <file>Images/bluetooth_live21.png</file>
+        <file>Images/bold.png</file>
+        <file>Images/camera.png</file>
+        <file>Images/cancel.png</file>
+        <file>Images/check_mark_.png</file>
+        <file>Images/check_mark_26.png</file>
+        <file>Images/Com_live21.png</file>
+        <file>Images/configuration.png</file>
+        <file>Images/configuration_live21.png</file>
+        <file>Images/controls.png</file>
+        <file>Images/controls_live21.png</file>
+        <file>Images/copy.png</file>
+        <file>Images/correct.png</file>
+        <file>Images/cut.png</file>
+        <file>Images/database.png</file>
+        <file>Images/databaselive21.png</file>
+        <file>Images/downtriangle.png</file>
+        <file>Images/Events.qml</file>
+        <file>Images/file.png</file>
+        <file>Images/film.png</file>
+        <file>Images/flight_live21.png</file>
+        <file>Images/format.png</file>
+        <file>Images/graph.png</file>
+        <file>Images/graph1.png</file>
+        <file>Images/Graph2.png</file>
+        <file>Images/greater-than.png</file>
+        <file>Images/grid.png</file>
+        <file>Images/humidifier_img.png</file>
+        <file>Images/info.png</file>
+        <file>Images/italic.png</file>
+        <file>Images/lan.png</file>
+        <file>Images/lan_live21.png</file>
+        <file>Images/languages.png</file>
+        <file>Images/li.png</file>
+        <file>Images/live_live21.png</file>
+        <file>Images/Lock.png</file>
+        <file>Images/lock_live21.png</file>
+        <file>Images/logo.png</file>
+        <file>Images/logout.png</file>
+        <file>Images/lung.png</file>
+        <file>Images/nebulizer.png</file>
+        <file>Images/new.webp</file>
+        <file>Images/notepad_live21.png</file>
+        <file>Images/open.jpg</file>
+        <file>Images/paste.jpg</file>
+        <file>Images/pause_live21.png</file>
+        <file>Images/plane.png</file>
+        <file>Images/prediction.png</file>
+        <file>Images/print.png</file>
+        <file>Images/redo.jpg</file>
+        <file>Images/refresh.png</file>
+        <file>Images/remote-access.png</file>
+        <file>Images/report (1).png</file>
+        <file>Images/respiration.png</file>
+        <file>Images/save as.jpg</file>
+        <file>Images/save.png</file>
+        <file>Images/screenrecorder_live21.png</file>
+        <file>Images/screensaver.jpg</file>
+        <file>Images/screenshot_live21.png</file>
+        <file>Images/search.png</file>
+        <file>Images/settings.png</file>
+        <file>Images/settings_live21.png</file>
+        <file>Images/signal-stream.png</file>
+        <file>Images/signal_live21.png</file>
+        <file>Images/spirometry.png</file>
+        <file>Images/stop_live21.png</file>
+        <file>Images/theme1_live21.png</file>
+        <file>Images/theme2_live21.png</file>
+        <file>Images/theme_live21qml - Copy.png</file>
+        <file>Images/theme_live21qml.png</file>
+        <file>Images/Themes.png</file>
+        <file>Images/underline.png</file>
+        <file>Images/unlock.png</file>
+        <file>Images/unlock_live21.png</file>
+        <file>Images/uptriangle.png</file>
+        <file>Images/usb.png</file>
+        <file>Images/usb_live21.png</file>
+        <file>Images/View.png</file>
+        <file>Images/web-management.png</file>
+        <file>Images/wifi-signal.png</file>
+        <file>Images/wifi-signal2.png</file>
+        <file>Images/wifi.lock.png</file>
+        <file>Images/wifi.unlock.png</file>
+        <file>Images/Wifi_live21.png</file>
+        <file>Images/wrong.png</file>
+        <file>Images/zoodm.png</file>
+        <file>Images/zoom.png</file>
+        <file>Images/zoom3.png</file>
+        <file>Images/export.png</file>
+        <file>Images1/logout.png</file>
+        <file>Images1/info.png</file>
+        <file>Images1/export.png</file>
+        <file>Images1/prediction.png</file>
+        <file>Images1/search.png</file>
+        <file>Images1/signal-stream.png</file>
+        <file>Images1/web-management.png</file>
+        <file>Images/back-btn.png</file>
+        <file>Images1/back-btn.png</file>
+        <file>Images1/remote-access.png</file>
+        <file>Images1/report (1).png</file>
+        <file>Images1/spirometry.png</file>
+        <file>Images/back-button.png</file>
+        <file>Images/close.png</file>
+        <file>Images/cross.png</file>
+        <file>Images/application.png</file>
+        <file>Images/log-in.png</file>
+        <file>Images/repairing-service.png</file>
+        <file>AutoDetectPopup.qml</file>
+        <file>ReportsPopup.qml</file>
+        <file>reliabilityPredictionPopup.qml</file>
+        <file>Images/VasmedLogoT.png</file>
+    </qresource>
+</RCC>

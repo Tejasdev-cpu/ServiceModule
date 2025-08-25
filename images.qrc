@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Images/alarm.png</file>
+        <file>Images/remote-access.png</file>
+        <file>Images/report (1).png</file>
+    </qresource>
+</RCC>
